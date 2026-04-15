@@ -1,0 +1,57 @@
+body {
+  font-family: Arial;
+  background-color: #595ea1;
+  margin: 0;
+}
+
+.contenedor {
+  max-width: 500px;
+  margin: 40px auto;
+  background: rgb(203, 221, 233);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: blue;
+  color: rgb(217, 170, 219);
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: darkblue;
+}
+
+#mensaje {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.rojo {
+  color: red;
+}
+
+.verde {
+  color: green;
+}
+
+@media (max-width: 600px) {
+  .contenedor {
+    margin: 10px;
+    padding: 15px;
+  }
+}
